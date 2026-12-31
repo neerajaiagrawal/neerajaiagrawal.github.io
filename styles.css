@@ -1927,3 +1927,16 @@ a.speaking-chip--link:hover {
   background: rgba(123,47,190,.35);
   color: #d4a8ff;
 }
+
+/* ── Inline SVG icons (replaced emoji) ── */
+.ico {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -0.125em;
+  flex-shrink: 0;
+}
+.recognition-icon,
+.skill-icon { color: var(--ms-blue); }
+.recognition-card--featured .recognition-icon { color: var(--ms-blue-dark, var(--ms-blue)); }
+.award-chip .ico { color: #F0A500; }

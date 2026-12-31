@@ -78,6 +78,26 @@
 </head>
 <body>
 
+  <!-- Inline icon sprite (replaces emoji icons) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/><path d="M12 18v-2h-.5"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-institution" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-cycle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+  </svg>
+
+
   <!-- NAV -->
   <nav id="navbar">
     <div class="nav-inner">
@@ -297,7 +317,7 @@
         </div>
 
         <div class="skill-card">
-          <div class="skill-icon">&#127942;</div>
+          <div class="skill-icon"><svg class="ico"><use href="#i-trophy"/></svg></div>
           <h3>Latest Certifications</h3>
           <ul>
             <li>OpenAI Consultative Solutions Practitioner &ndash; OpenAI Partner Network</li>
@@ -459,7 +479,7 @@
         </a>
         <a href="https://www.scrumalliance.org/community/profile/nagrawal108"
            target="_blank" rel="noopener" class="cert-badge cert-badge--scrum">
-          <div class="badge-icon">&#127744;</div>
+          <div class="badge-icon"><svg class="ico"><use href="#i-cycle"/></svg></div>
           <span>Certified Scrum Product Owner (CSPO)</span>
           <span class="cert-year">2025–2027</span>
         </a>
@@ -477,7 +497,7 @@
         </a>
         <a href="https://www.linkedin.com/in/neerajragrawal/"
            target="_blank" rel="noopener" class="cert-badge cert-badge--scrum">
-          <div class="badge-icon">&#127979;</div>
+          <div class="badge-icon"><svg class="ico"><use href="#i-institution"/></svg></div>
           <span>eCornell Emerging Leaders Accelerator</span>
           <span class="cert-year">Sep 2024</span>
         </a>
@@ -588,7 +608,7 @@
             <span>Power BI</span>
           </div>
           <div class="project-impact">
-            <span>&#128200;</span> 600+ users onboarded · 700+ shared mailboxes automated · $300K+ annual Salesforce licence savings · CRM–Marketo pipeline unified · Microsoft Global Sales TOM advisory
+            <span><svg class="ico"><use href="#i-chart"/></svg></span> 600+ users onboarded · 700+ shared mailboxes automated · $300K+ annual Salesforce licence savings · CRM–Marketo pipeline unified · Microsoft Global Sales TOM advisory
           </div>
         </div>
 
@@ -620,7 +640,7 @@
             <span>Power BI</span>
           </div>
           <div class="project-impact">
-            <span>&#128200;</span> 400+ agents onboarded · 30% reduction in AHT · HIPAA-compliant audit trail · Automated case creation on every inbound call
+            <span><svg class="ico"><use href="#i-chart"/></svg></span> 400+ agents onboarded · 30% reduction in AHT · HIPAA-compliant audit trail · Automated case creation on every inbound call
           </div>
         </div>
 
@@ -653,7 +673,7 @@
             <span>Power BI</span>
           </div>
           <div class="project-impact">
-            <span>&#128200;</span> 500+ agents onboarded · 28% reduction in Average Handle Time · 3 min saved per call via screen-pop · 100% call-to-case traceability
+            <span><svg class="ico"><use href="#i-chart"/></svg></span> 500+ agents onboarded · 28% reduction in Average Handle Time · 3 min saved per call via screen-pop · 100% call-to-case traceability
           </div>
         </div>
 
@@ -685,7 +705,7 @@
             <span>Azure DevOps</span>
           </div>
           <div class="project-impact">
-            <span>&#128200;</span> 700+ users onboarded · 12 countries · 60% faster quote-to-order cycle · 30+ automated integration touchpoints
+            <span><svg class="ico"><use href="#i-chart"/></svg></span> 700+ users onboarded · 12 countries · 60% faster quote-to-order cycle · 30+ automated integration touchpoints
           </div>
         </div>
 
@@ -728,7 +748,7 @@
             <span>Deloitte Collaboration</span>
           </div>
           <div class="project-impact">
-            <span>&#128200;</span> 11% reduction in AHT · Winback · Retain · Proactive – multi-million dollar revenue apps · Oracle Open World showcase
+            <span><svg class="ico"><use href="#i-chart"/></svg></span> 11% reduction in AHT · Winback · Retain · Proactive – multi-million dollar revenue apps · Oracle Open World showcase
           </div>
         </div>
 
@@ -749,7 +769,7 @@
             <span>Agile Pod Delivery</span>
           </div>
           <div class="project-impact">
-            <span>&#129309;</span> Seamless loyalty continuity across major US airline merger
+            <span><svg class="ico"><use href="#i-handshake"/></svg></span> Seamless loyalty continuity across major US airline merger
           </div>
         </div>
 
@@ -771,7 +791,7 @@
             <span>Enterprise Integration</span>
           </div>
           <div class="project-impact">
-            <span>&#127963;</span> 6+ years · Multiple industries · Green field &amp; maintenance
+            <span><svg class="ico"><use href="#i-institution"/></svg></span> 6+ years · Multiple industries · Green field &amp; maintenance
           </div>
         </div>
 
@@ -795,7 +815,7 @@
             <span>Telecom Domain</span>
           </div>
           <div class="project-impact">
-            <span>&#127970;</span> Career foundation · Delivery Excellence Award · UK Telecom
+            <span><svg class="ico"><use href="#i-building"/></svg></span> Career foundation · Delivery Excellence Award · UK Telecom
           </div>
         </div>
 
@@ -817,7 +837,7 @@
             <span>Web Development</span>
           </div>
           <div class="project-impact">
-            <span>&#127793;</span> The origin of a 22-year CRM career · Self-taught foundation
+            <span><svg class="ico"><use href="#i-sprout"/></svg></span> The origin of a 22-year CRM career · Self-taught foundation
           </div>
         </div>
 
@@ -888,7 +908,7 @@
           <span>OCR</span>
         </div>
         <div class="project-impact">
-          <span>&#128200;</span> Working end-to-end POC · deterministic, auditable decisioning · PII auto-redaction · human-in-the-loop Teams approvals · 71 automated tests on the rules engine
+          <span><svg class="ico"><use href="#i-chart"/></svg></span> Working end-to-end POC · deterministic, auditable decisioning · PII auto-redaction · human-in-the-loop Teams approvals · 71 automated tests on the rules engine
         </div>
       </div>
     </div>
@@ -904,65 +924,65 @@
       <div class="recognition-grid">
 
         <div class="recognition-card recognition-card--speaking">
-          <div class="recognition-icon">&#127908;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-mic"/></svg></div>
           <h3>Expert Speaker – Symbiosis Centre for Distance Learning</h3>
           <p>Invited as a <strong>Global AI Expert</strong> by <strong>Symbiosis Centre for Distance Learning</strong> (SCDL, Pune – AICTE Approved) in partnership with the <strong>Institution's Innovation Council</strong> (Ministry of Education, India) to deliver a masterclass on <strong>"Generative AI for Professionals"</strong>. Conducted a live Zoom webinar attended by <strong>200+ professionals</strong> – received outstanding audience feedback.</p>
           <div class="speaking-meta">
             <span class="speaking-chip">&#10003; Delivered · June 2026</span>
-            <span class="speaking-chip">&#127760; Live Webinar · 200+ Attendees</span>
-            <span class="speaking-chip">&#127979; SCDL, Pune · AICTE Approved</span>
-            <a href="scdl-masterclass.jpg" target="_blank" rel="noopener" class="speaking-chip speaking-chip--link">&#128196; View Event Flyer &#8599;</a>
+            <span class="speaking-chip"><svg class="ico"><use href="#i-globe"/></svg> Live Webinar · 200+ Attendees</span>
+            <span class="speaking-chip"><svg class="ico"><use href="#i-institution"/></svg> SCDL, Pune · AICTE Approved</span>
+            <a href="scdl-masterclass.jpg" target="_blank" rel="noopener" class="speaking-chip speaking-chip--link"><svg class="ico"><use href="#i-doc"/></svg> View Event Flyer &#8599;</a>
           </div>
         </div>
 
         <div class="recognition-card recognition-card--featured">
-          <div class="recognition-icon">&#128161;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-bulb"/></svg></div>
           <h3>Winner – Bluebolt Hackathon/Ideathon</h3>
           <p>Named a <strong>Winner of Cognizant's Bluebolt Hackathon/Ideathon (Q4 2026)</strong> – the firm's grassroots innovation program – and honored with the <strong>"Raising the Bar"</strong> recognition for turning a bold AI idea into real-world client value.</p>
           <div class="speaking-meta">
-            <span class="speaking-chip">&#127942; Bluebolt Winner · Q4 2026</span>
-            <span class="speaking-chip">&#11088; "Raising the Bar"</span>
+            <span class="speaking-chip"><svg class="ico"><use href="#i-trophy"/></svg> Bluebolt Winner · Q4 2026</span>
+            <span class="speaking-chip"><svg class="ico"><use href="#i-star"/></svg> "Raising the Bar"</span>
           </div>
         </div>
 
         <div class="recognition-card recognition-card--featured">
-          <div class="recognition-icon">&#127775;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-star"/></svg></div>
           <h3>Microsoft Power CAT Trainer</h3>
           <p>Authorized trainer for Microsoft's <strong>Copilot Acceleration Team (Power CAT)</strong> – delivering sessions on Agentic AI, Copilot, and Microsoft AI topics to enterprise clients as part of Cognizant's Microsoft trainer partnership.</p>
         </div>
 
         <div class="recognition-card">
-          <div class="recognition-icon">&#129351;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-medal"/></svg></div>
           <h3>Ranked #1 – Global Top 30 Digital Leaders</h3>
           <p>Selected among <strong>Top 30 associates globally</strong> as a Future Digital Leader at Cognizant EAS – and <strong>ranked #1</strong> in the program. Personally mentored for 4 months by Cognizant's <strong>Ex Global CIO &amp; Ex Global Innovation Head</strong> – a single leader who held both roles – across Innovation, Leadership, Business Development, and Digital Transformation.</p>
         </div>
 
         <div class="recognition-card">
-          <div class="recognition-icon">&#127942;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-trophy"/></svg></div>
           <h3>Platinum Award – Cognizant</h3>
           <p>Awarded Cognizant's <strong>Platinum Award</strong> – the highest recognition tier – for continuous innovations in Delivery Transformation. Executed seamless <strong>Agile Transformation at American Airlines</strong> with faster time-to-market and efficient parallel deployments streamlined into a common repository.</p>
         </div>
 
         <div class="recognition-card" data-delay="150">
-          <div class="recognition-icon">&#127941;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-medal"/></svg></div>
           <h3>Manager of the Quarter – Cognizant</h3>
           <p>Awarded <strong>Manager of the Quarter</strong> for Siebel Open UI Innovation Pack 2015 at American Airlines – delivering UX innovations that resulted in an <strong>11% reduction in Average Handle Time (AHT)</strong> for the AAdvantage Call Center.</p>
         </div>
 
         <div class="recognition-card">
-          <div class="recognition-icon">&#127942;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-trophy"/></svg></div>
           <h3>Cognizant Emerging Leader</h3>
           <p>Recognized for completing the <strong>Leadership Curriculum at Cognizant Academy</strong> – demonstrating exemplary leadership skills and mentoring associates across the organization.</p>
         </div>
 
         <div class="recognition-card" data-delay="250">
-          <div class="recognition-icon">&#127891;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-cap"/></svg></div>
           <h3>Digital Transformation Senpai Mentor</h3>
           <p>Recognized by Cognizant Academy for mentoring <strong>30+ associates globally</strong> in Innovation, Pivots, Storytelling, and Business Development – helping them connect digital opportunities with Industry 4.0 technologies.</p>
         </div>
 
         <div class="recognition-card">
-          <div class="recognition-icon">&#127963;</div>
+          <div class="recognition-icon"><svg class="ico"><use href="#i-institution"/></svg></div>
           <h3>Government Affairs Ambassador</h3>
           <p>Serves as Cognizant's Government Affairs Ambassador for the <strong>Dallas Metroplex</strong>, partnering with civic and business leaders to translate technology insights into community impact.</p>
         </div>
@@ -972,8 +992,8 @@
       <div class="awards-strip">
         <div class="awards-strip-label">Earlier Career Recognition</div>
         <div class="awards-strip-items">
-          <div class="award-chip"><span>&#11088;</span> Infosys SPOT Awards (3×) · Siebel Open UI POC (2013) · Offshore Delivery Lead (2011) · Complex Siebel Customization (2010)</div>
-          <div class="award-chip"><span>&#11088;</span> Delivery Excellence Award · Tech Mahindra · VC++ Telecom CRM · 2008</div>
+          <div class="award-chip"><span><svg class="ico"><use href="#i-star"/></svg></span> Infosys SPOT Awards (3×) · Siebel Open UI POC (2013) · Offshore Delivery Lead (2011) · Complex Siebel Customization (2010)</div>
+          <div class="award-chip"><span><svg class="ico"><use href="#i-star"/></svg></span> Delivery Excellence Award · Tech Mahindra · VC++ Telecom CRM · 2008</div>
         </div>
       </div>
 
@@ -1033,7 +1053,7 @@
               <span class="newsletter-stat-label">Cadence</span>
             </div>
             <div class="newsletter-stat">
-              <span class="newsletter-stat-num">&#128200;</span>
+              <span class="newsletter-stat-num"><svg class="ico"><use href="#i-chart"/></svg></span>
               <span class="newsletter-stat-label">Rapid Growth</span>
             </div>
           </div>
@@ -1068,7 +1088,7 @@
               <span class="newsletter-stat-label">Per Issue</span>
             </div>
             <div class="newsletter-stat">
-              <span class="newsletter-stat-num">&#128161;</span>
+              <span class="newsletter-stat-num"><svg class="ico"><use href="#i-bulb"/></svg></span>
               <span class="newsletter-stat-label">Fresh Ideas</span>
             </div>
           </div>
@@ -1087,7 +1107,7 @@
       </div>
 
       <div class="newsletter-cta-strip">
-        <span>&#128161;</span>
+        <span><svg class="ico"><use href="#i-bulb"/></svg></span>
         <span>Combined readership of <strong>over 2,200</strong> professionals across both newsletters – and growing every week.</span>
       </div>
 
@@ -1132,7 +1152,7 @@
                       <h3>Bachelor of Engineering – Computer Science</h3>
                       <p class="edu-school">Doctor Babasaheb Ambedkar Marathwada University</p>
                     </div>
-                    <div class="edu-grade edu-grade--gold">&#127942;</div>
+                    <div class="edu-grade edu-grade--gold"><svg class="ico"><use href="#i-trophy"/></svg></div>
                   </div>
                   <p class="edu-desc"><strong>University Topper</strong> for the Computer Science &amp; Engineering stream. Also served as <strong>General Secretary of the Students Council</strong> for the Academic Year 2003–2004 – demonstrating leadership alongside academic excellence.</p>
                   <div class="edu-tags"><span>University Topper</span><span>Computer Science</span><span>Student Leadership</span></div>
@@ -1306,7 +1326,7 @@
       <div class="testimonial-cta">
         <a href="https://www.linkedin.com/in/neerajragrawal/details/recommendations/"
            target="_blank" rel="noopener" class="btn btn-outline">
-          &#128101; View All Recommendations on LinkedIn
+          <svg class="ico"><use href="#i-users"/></svg> View All Recommendations on LinkedIn
         </a>
       </div>
     </div>
@@ -1374,7 +1394,7 @@
       </div><!-- /contact-layout -->
 
       <div class="contact-note">
-        <span>&#127757;</span> Based in Dallas Metroplex, Texas &nbsp;·&nbsp; Available for remote &amp; on-site engagements worldwide
+        <span><svg class="ico"><use href="#i-globe"/></svg></span> Based in Dallas Metroplex, Texas &nbsp;·&nbsp; Available for remote &amp; on-site engagements worldwide
       </div>
     </div>
   </section>
